@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+         casca de bala
+    </h1>
+    <!-- ON CLICK PERMITE EXECUTAR UM EVENTO APOS O USUARIO EFETUAR O CLICK COM O MOUSE EM UMA REGIÃO DO SITE-->
+    <button onclick="iai.opa()">
+         clica aqui
+    </button>
+    <button ondblclick="click2x.opa()"> <!-- DOS CLICKS DO MOUSE EXECUTA ESSE EVENTO    -->
+         2 CLIQUES
+    </button>
+    <p onmouseover="Mhover.opa()" onmouseout="Mout.opa()">TEXTO </p><!-- QUANDO PASSA O MOUS E EMCIMA DO ELEMENTO ELE EXECUTA O EVENTO-->
+    <div class="caixa" style="width: 200px;margin: auto auto; height: auto; background-color: lightgray;" onmousemove="mostrartexto()">
+        mova aqui
+         <p id="mensagem"></p>
+    </div>
+    <input onfocus="limpatexto()" id="campotexto"
+    style="padding:80px";
+    placeholder="Digite alguma coisa"
+    value="Já vem com texto">
+    <h2>Aprendendo javasript</h2>
+    <input type="text"
+    id="nome"
+    onchange="mostrartexto()"
+    placeholder="Digite seu nome">
+    <p id="mensagem"></p>
+   
+    <!-- a função foi chamada do desafio6.js  --> 
+    <p id="texto"></p>
+    <p id="frase1"></p>
+    <p id="frase2"></p>
+    <script src="desafio6.js">
+        alert('Bem vindos ')
+    </script>
+   
+</body>
+</html>
